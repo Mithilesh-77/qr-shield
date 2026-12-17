@@ -1,0 +1,6 @@
+{
+  "name": "QR Shield",
+  "description": "AI-Powered QR Code Security & Phishing Detection Platform",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
